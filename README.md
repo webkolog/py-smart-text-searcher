@@ -4,7 +4,7 @@
 [![Python: 3.x](https://img.shields.io/badge/Python-3.x-3776AB.svg)](https://www.python.org/)
 [![CI](https://github.com/webkolog/py-smart-text-searcher/actions/workflows/python-tests.yml/badge.svg)](https://github.com/webkolog/py-smart-text-searcher/actions)
 [![Latest Stable Version](https://img.shields.io/github/v/release/webkolog/py-smart-text-searcher?color=blue)](https://github.com/webkolog/py-smart-text-searcher/releases)
-[![Total Downloads](https://img.shields.io/github/downloads/webkolog/py-smart-text-searcher/total.svg)](https://github.com/webkolog/py-smart-text-searcher/releases)
+
 
 **Version:** 1.0
 
